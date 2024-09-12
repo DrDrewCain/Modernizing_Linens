@@ -1,0 +1,19 @@
+(We at Modernizing) > Builds a platform / improved UI/UX -> Old Websites
+
+(Display all items from website a, b, c) -> items -> create directs (links) to relevant website for which item exist on (internal): 
+
+We create a flow:
+
+User --> Order directly from Modernizing : We (Handle) order syncs (between) old + new (ours) -->
+
+User -> Orders -> TableClothe Size L : --> (Our Website) : We have to handle/fulfil (requests):
+
+(We have to sent request) -> to old website (that) an order has been placed: (This can be either manual or automatic --> need to see)
+
+--> prefill: User provides us --> (Their information) --> we use that information (securely)  (NOT CREDIT CARD INFO) --> handle placing orders onto the old website
+
+If user > Returns > Item < Item goes to > Old website (warehouse): 
+
+Modernizing > Handle > labels (we have to) give said label to > user : print said label : label -> delivery -> Old website warehouse
+
+: We get a ping > If returned;
